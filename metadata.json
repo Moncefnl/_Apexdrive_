@@ -1,0 +1,6 @@
+{
+  "name": "أبيكس لتأجير السيارات بالجزائر | Apex Car Rental",
+  "description": "منصة متطورة لتأجير السيارات في الجزائر بأفضل الأسعار بالدينار الجزائري (د.ج). حجز فوري 24/7، أسطول حديث ومعقم، وتوصيل للمطارات والفنادق.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
